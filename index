@@ -1,0 +1,23 @@
+<table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; background-color:#000000; color:#ffffff; border-radius:12px; padding:16px; max-width:520px; width:100%;">
+  <tr>
+    <td style="padding-right:16px; vertical-align:middle; text-align:center; width:120px;">
+      <img src="https://raw.githubusercontent.com/reasoniq99/reasoniq99-logo/main/logo.png" alt="ReasonIQ99" width="90" height="90" style="border-radius:50%; border:2px solid #FFD700; display:block; margin:0 auto;">
+      <div style="color:#FFD700; font-weight:bold; font-size:13px; margin-top:6px; letter-spacing:1px;">ReasonIQ99</div>
+      <div style="color:#aaaaaa; font-size:10px; margin-top:2px;">Learn • Practice • Select</div>
+    </td>
+    <td style="border-left:2px solid #FFD700; padding-left:16px; vertical-align:middle;">
+      <div style="font-size:22px; font-weight:bold; color:#ffffff; line-height:26px;">Rathod Naveen</div>
+      <div style="font-size:13px; color:#FFD700; font-weight:bold; margin:3px 0 8px 0;">Founder, ReasonIQ99</div>
+      <div style="font-size:12px; color:#cccccc; line-height:16px; margin-bottom:10px;">M.Tech CSE-AIML, Osmania University<br>Reasoning & Quantitative Aptitude</div>
+      <div style="font-size:12px; line-height:21px; color:#ffffff;">
+        📞 <a href="tel:+918185808476" style="color:#ffffff; text-decoration:none;">+91 81858 08476</a><br>
+        ✉️ <a href="mailto:info@reasoniq99.in" style="color:#ffffff; text-decoration:none;">info@reasoniq99.in</a><br>
+        🌐 <a href="https://reasoniq99.in" style="color:#FFD700; text-decoration:none; font-weight:bold;">reasoniq99.in</a><br>
+        📸 <a href="https://instagram.com/reasoniq99" style="color:#ffffff; text-decoration:none;">@reasoniq99</a>
+      </div>
+      <div style="margin-top:12px;">
+        <a href="https://reasoniq99.in" style="background-color:#FFD700; color:#000000; text-decoration:none; font-size:12px; font-weight:bold; padding:7px 14px; border-radius:20px; display:inline-block;">Visit Website</a>
+      </div>
+    </td>
+  </tr>
+</table>
